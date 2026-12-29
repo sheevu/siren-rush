@@ -1,0 +1,2047 @@
+{
+  "format": "glTF 2.0 binary",
+  "axes": "Y-up, original recipe scale and pivot",
+  "source_sha256": "e1dcf333931406c544780aeb0f0e9ea88d111bbc30f29dcc6aaf7664b27c249a",
+  "assets": [
+    {
+      "id": "CHR_Police_01",
+      "path": "models/CHR/CHR_Police_01.glb",
+      "source_operations": 111,
+      "vertices": 5220,
+      "triangles": 2504,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.344,
+        0.0175,
+        -0.145
+      ],
+      "bounds_max": [
+        0.344,
+        1.815,
+        0.19
+      ],
+      "bytes": 204216,
+      "sha256": "4dfeedb75a52a377709c7d85e54ee1baea19f02cede42daac123d67496769e21"
+    },
+    {
+      "id": "CHR_Police_Lady_01",
+      "path": "models/CHR/CHR_Police_Lady_01.glb",
+      "source_operations": 114,
+      "vertices": 5844,
+      "triangles": 2780,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.321,
+        0.0175,
+        -0.1675
+      ],
+      "bounds_max": [
+        0.321,
+        1.815,
+        0.19
+      ],
+      "bytes": 228300,
+      "sha256": "cf1fdf80e0457b9121d9a2bd29c76b2f3b0d68c2606b46b5704075b589e7ce2c"
+    },
+    {
+      "id": "CHR_Police_Traffic_01",
+      "path": "models/CHR/CHR_Police_Traffic_01.glb",
+      "source_operations": 101,
+      "vertices": 5004,
+      "triangles": 2410,
+      "draw_groups": 2,
+      "bounds_min": [
+        -0.3303,
+        0.0175,
+        -0.17
+      ],
+      "bounds_max": [
+        0.51,
+        1.825,
+        0.19
+      ],
+      "bytes": 201508,
+      "sha256": "b113744459471105599e4e2295fa72756cda5abd79b7a8734b0222ead0bd42f3"
+    },
+    {
+      "id": "CHR_Police_Inspector_01",
+      "path": "models/CHR/CHR_Police_Inspector_01.glb",
+      "source_operations": 112,
+      "vertices": 5028,
+      "triangles": 2440,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3867,
+        0.0175,
+        -0.158
+      ],
+      "bounds_max": [
+        0.3867,
+        1.831,
+        0.19
+      ],
+      "bytes": 196952,
+      "sha256": "f633bdc77ac77f8260680e13e2349bfe04ebd89d26ad69a340a5a4084f74c044"
+    },
+    {
+      "id": "CHR_Police_HomeGuard_01",
+      "path": "models/CHR/CHR_Police_HomeGuard_01.glb",
+      "source_operations": 110,
+      "vertices": 4932,
+      "triangles": 2368,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.344,
+        0.0175,
+        -0.1295
+      ],
+      "bounds_max": [
+        0.344,
+        1.81,
+        0.198
+      ],
+      "bytes": 193092,
+      "sha256": "1863d22df61069220a1ff5ae62c9896623f8c1d438ea1b7218e5014d8c28c9fa"
+    },
+    {
+      "id": "CHR_Security_01",
+      "path": "models/CHR/CHR_Security_01.glb",
+      "source_operations": 106,
+      "vertices": 4992,
+      "triangles": 2440,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.344,
+        0.0175,
+        -0.158
+      ],
+      "bounds_max": [
+        0.344,
+        1.831,
+        0.19
+      ],
+      "bytes": 195632,
+      "sha256": "573ee4ac76d39c410d1771820bd40e5912974182cc9b4567e9c85cd1a25e3536"
+    },
+    {
+      "id": "CHR_Security_Hospital_01",
+      "path": "models/CHR/CHR_Security_Hospital_01.glb",
+      "source_operations": 97,
+      "vertices": 4296,
+      "triangles": 2044,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3344,
+        0.0175,
+        -0.1295
+      ],
+      "bounds_max": [
+        0.3344,
+        1.81,
+        0.198
+      ],
+      "bytes": 168256,
+      "sha256": "aba35ae82346ce1a0d6f879d2c49c4273b6bc9fa4655d07d54e4ff3dda747e89"
+    },
+    {
+      "id": "CHR_Security_Lady_01",
+      "path": "models/CHR/CHR_Security_Lady_01.glb",
+      "source_operations": 109,
+      "vertices": 5568,
+      "triangles": 2684,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3114,
+        0.0175,
+        -0.1675
+      ],
+      "bounds_max": [
+        0.3114,
+        1.831,
+        0.19
+      ],
+      "bytes": 217796,
+      "sha256": "13c4ea1eda53425fb2534c9659e02d0f104d9acb403da721ac5f2ca545194d4d"
+    },
+    {
+      "id": "CHR_Security_Gate_01",
+      "path": "models/CHR/CHR_Security_Gate_01.glb",
+      "source_operations": 105,
+      "vertices": 5880,
+      "triangles": 2912,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.338,
+        0.0175,
+        -0.158
+      ],
+      "bounds_max": [
+        0.342,
+        1.831,
+        0.254
+      ],
+      "bytes": 230420,
+      "sha256": "e35d2e3d38719ed0baee90daea4927b607d69af2956234e4259df2ab671ece55"
+    },
+    {
+      "id": "CHR_Security_Bouncer_01",
+      "path": "models/CHR/CHR_Security_Bouncer_01.glb",
+      "source_operations": 96,
+      "vertices": 10944,
+      "triangles": 5364,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.4374,
+        0.0175,
+        -0.1504
+      ],
+      "bounds_max": [
+        0.4428,
+        1.7525,
+        0.19
+      ],
+      "bytes": 427504,
+      "sha256": "0cfaf9030fe6f805f943749029d9089f07197c73f556d3f31940f217049ca05a"
+    },
+    {
+      "id": "CHR_Driver_01",
+      "path": "models/CHR/CHR_Driver_01.glb",
+      "source_operations": 105,
+      "vertices": 10620,
+      "triangles": 5252,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.344,
+        0.0175,
+        -0.158
+      ],
+      "bounds_max": [
+        0.344,
+        1.831,
+        0.19
+      ],
+      "bytes": 415112,
+      "sha256": "5f2a45e2ad0278d2b8132a6f5dce9006242d8c243323231ebe942d6b4ebfb17a"
+    },
+    {
+      "id": "CHR_Driver_ChachaTurbo_01",
+      "path": "models/CHR/CHR_Driver_ChachaTurbo_01.glb",
+      "source_operations": 107,
+      "vertices": 4944,
+      "triangles": 2340,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3726,
+        0.0175,
+        -0.1866
+      ],
+      "bounds_max": [
+        0.3847,
+        1.8706,
+        0.19
+      ],
+      "bytes": 193388,
+      "sha256": "f203e2a149966cde2702c27827b2e7ae8906e4212a66a70bd5df573a8ba47ea1"
+    },
+    {
+      "id": "CHR_Driver_RajuRapid_01",
+      "path": "models/CHR/CHR_Driver_RajuRapid_01.glb",
+      "source_operations": 89,
+      "vertices": 4224,
+      "triangles": 1996,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.336,
+        0.0175,
+        -0.1295
+      ],
+      "bounds_max": [
+        0.342,
+        1.81,
+        0.198
+      ],
+      "bytes": 165316,
+      "sha256": "9cc00a115224cc229a9447f15d2642369b79e46432e9ce5cd44a491522983dd7"
+    },
+    {
+      "id": "CHR_Driver_Lady_01",
+      "path": "models/CHR/CHR_Driver_Lady_01.glb",
+      "source_operations": 106,
+      "vertices": 5184,
+      "triangles": 2456,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3175,
+        0.0175,
+        -0.1675
+      ],
+      "bounds_max": [
+        0.3175,
+        1.81,
+        0.198
+      ],
+      "bytes": 202628,
+      "sha256": "cc8d924abf2e4630632e62d8be99e37744be5e14f678a40e764b74aa43724d2f"
+    },
+    {
+      "id": "CHR_Driver_AutoWala_01",
+      "path": "models/CHR/CHR_Driver_AutoWala_01.glb",
+      "source_operations": 115,
+      "vertices": 5304,
+      "triangles": 2552,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3303,
+        0.0175,
+        -0.135
+      ],
+      "bounds_max": [
+        0.342,
+        1.7525,
+        0.19
+      ],
+      "bytes": 207556,
+      "sha256": "7edbf8aa20d17ba8b4b68f4cef6a07fee99e9397bab7161650b0f59ae671a4f6"
+    },
+    {
+      "id": "CHR_Paramedic_01",
+      "path": "models/CHR/CHR_Paramedic_01.glb",
+      "source_operations": 96,
+      "vertices": 4416,
+      "triangles": 2096,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.392,
+        0.0175,
+        -0.14
+      ],
+      "bounds_max": [
+        0.3344,
+        1.81,
+        0.198
+      ],
+      "bytes": 172832,
+      "sha256": "bf97be341de0905a546dd23289af5576544d1afdb84330bf5902ae9c408ea1e7"
+    },
+    {
+      "id": "CHR_Doctor_Simran_01",
+      "path": "models/CHR/CHR_Doctor_Simran_01.glb",
+      "source_operations": 97,
+      "vertices": 4620,
+      "triangles": 2212,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3175,
+        0.0175,
+        -0.1525
+      ],
+      "bounds_max": [
+        0.3175,
+        1.7375,
+        0.19
+      ],
+      "bytes": 180840,
+      "sha256": "10ac529555c44664cd42f65c966cf6937f9ccbf19b1064bc3aac7468c2474b27"
+    },
+    {
+      "id": "CHR_Doctor_01",
+      "path": "models/CHR/CHR_Doctor_01.glb",
+      "source_operations": 104,
+      "vertices": 4860,
+      "triangles": 2328,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3303,
+        0.0175,
+        -0.1295
+      ],
+      "bounds_max": [
+        0.3303,
+        1.7525,
+        0.2059
+      ],
+      "bytes": 190260,
+      "sha256": "c140f52ba52468bb6761e3de467e1cc91ef2708644f026149d3eb1ae1f36ba99"
+    },
+    {
+      "id": "CHR_Nurse_01",
+      "path": "models/CHR/CHR_Nurse_01.glb",
+      "source_operations": 97,
+      "vertices": 4992,
+      "triangles": 2360,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3175,
+        0.0175,
+        -0.23
+      ],
+      "bounds_max": [
+        0.3175,
+        1.7975,
+        0.19
+      ],
+      "bytes": 195116,
+      "sha256": "83e1720a68ab076fde8ade410cb5896d7527dda0f5b14a3485b8b22fb32852da"
+    },
+    {
+      "id": "CHR_WardBoy_01",
+      "path": "models/CHR/CHR_WardBoy_01.glb",
+      "source_operations": 88,
+      "vertices": 4008,
+      "triangles": 1904,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3344,
+        0.0175,
+        -0.1295
+      ],
+      "bounds_max": [
+        0.342,
+        1.7525,
+        0.19
+      ],
+      "bytes": 156988,
+      "sha256": "77803479845fec0862c1fcd73a57bd4c9e2f28e81341697410decc66a730a847"
+    },
+    {
+      "id": "CHR_Patient_01",
+      "path": "models/CHR/CHR_Patient_01.glb",
+      "source_operations": 62,
+      "vertices": 3564,
+      "triangles": 1712,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.34,
+        0.015,
+        -1.005
+      ],
+      "bounds_max": [
+        0.34,
+        0.3167,
+        0.75
+      ],
+      "bytes": 139876,
+      "sha256": "d9e1febb5f8fce57d987d818a44b715749a40a948353901b44650b3409e33f3b"
+    },
+    {
+      "id": "CHR_Animal_Cow_01",
+      "path": "models/CHR/CHR_Animal_Cow_01.glb",
+      "source_operations": 35,
+      "vertices": 2700,
+      "triangles": 1260,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3875,
+        0.0,
+        -1.0
+      ],
+      "bounds_max": [
+        0.3875,
+        1.8888,
+        1.237
+      ],
+      "bytes": 106084,
+      "sha256": "e030f9201a2d99f60ebc2d34efbe53b4d771d310f08334cb08d59a667e47208f"
+    },
+    {
+      "id": "CHR_Public_Man_01",
+      "path": "models/CHR/CHR_Public_Man_01.glb",
+      "source_operations": 83,
+      "vertices": 3864,
+      "triangles": 1828,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3344,
+        0.0175,
+        -0.1295
+      ],
+      "bounds_max": [
+        0.342,
+        1.7525,
+        0.19
+      ],
+      "bytes": 151356,
+      "sha256": "07c53bb486b3ce821a26cb8d855d6c91d113f61c16759cde64c0f6f49fb7318a"
+    },
+    {
+      "id": "CHR_Public_Woman_01",
+      "path": "models/CHR/CHR_Public_Woman_01.glb",
+      "source_operations": 96,
+      "vertices": 5040,
+      "triangles": 2380,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3114,
+        0.0175,
+        -0.23
+      ],
+      "bounds_max": [
+        0.3114,
+        1.7375,
+        0.19
+      ],
+      "bytes": 196960,
+      "sha256": "1e442c07789623849fa65e4072e7e3273818a60608a4373e0124048589f2d896"
+    },
+    {
+      "id": "CHR_Public_Youth_01",
+      "path": "models/CHR/CHR_Public_Youth_01.glb",
+      "source_operations": 86,
+      "vertices": 4032,
+      "triangles": 1912,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3344,
+        0.0175,
+        -0.1352
+      ],
+      "bounds_max": [
+        0.3344,
+        1.7525,
+        0.19
+      ],
+      "bytes": 157968,
+      "sha256": "b6248c71ff76993c98239977b36327b4799787e5de97fb4653224d698d2f4f2c"
+    },
+    {
+      "id": "CHR_Public_Vendor_01",
+      "path": "models/CHR/CHR_Public_Vendor_01.glb",
+      "source_operations": 109,
+      "vertices": 4632,
+      "triangles": 2204,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3344,
+        0.0175,
+        -0.1866
+      ],
+      "bounds_max": [
+        0.3344,
+        1.8706,
+        0.19
+      ],
+      "bytes": 181324,
+      "sha256": "024d70ee1138a6513c87c33bdcf9724bd2907cc0b2d857e2e0282e9b99bca76f"
+    },
+    {
+      "id": "CHR_Public_Rider_01",
+      "path": "models/CHR/CHR_Public_Rider_01.glb",
+      "source_operations": 85,
+      "vertices": 4320,
+      "triangles": 2056,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3344,
+        0.0175,
+        -0.17
+      ],
+      "bounds_max": [
+        0.342,
+        1.825,
+        0.19
+      ],
+      "bytes": 169116,
+      "sha256": "f8137c1b14a3de2491ee16e3cfc062950fd23f6f07b3a66fdea6ddb4b08d0121"
+    },
+    {
+      "id": "VEH_Ambulance_Core",
+      "path": "models/VEH/VEH_Ambulance_Core.glb",
+      "source_operations": 218,
+      "vertices": 15660,
+      "triangles": 7758,
+      "draw_groups": 4,
+      "bounds_min": [
+        -1.275,
+        0.0,
+        -2.63
+      ],
+      "bounds_max": [
+        1.275,
+        2.485,
+        2.405
+      ],
+      "bytes": 631024,
+      "sha256": "a326214577cf06c1cc3554a5db2c4ecc2dd5a10175d919dcfe6e5b7510bf4df8"
+    },
+    {
+      "id": "VEH_Ambulance_Rescue",
+      "path": "models/VEH/VEH_Ambulance_Rescue.glb",
+      "source_operations": 274,
+      "vertices": 23212,
+      "triangles": 11590,
+      "draw_groups": 4,
+      "bounds_min": [
+        -1.2625,
+        0.002,
+        -2.45
+      ],
+      "bounds_max": [
+        1.2625,
+        2.695,
+        2.385
+      ],
+      "bytes": 917864,
+      "sha256": "5f6ce00af68ff69e834cd8975d8fe8e07f3018d31a6b6c5b5d2cfa617a801a2e"
+    },
+    {
+      "id": "VEH_Ambulance_Offroad4x4",
+      "path": "models/VEH/VEH_Ambulance_Offroad4x4.glb",
+      "source_operations": 274,
+      "vertices": 23212,
+      "triangles": 11590,
+      "draw_groups": 4,
+      "bounds_min": [
+        -1.2625,
+        0.002,
+        -2.45
+      ],
+      "bounds_max": [
+        1.2625,
+        2.695,
+        2.385
+      ],
+      "bytes": 916676,
+      "sha256": "e9f865baed81f5bf704c6f8ba96f55f43b996fb842c12f264ff3bea6623e532b"
+    },
+    {
+      "id": "VEH_Ambulance_ICU",
+      "path": "models/VEH/VEH_Ambulance_ICU.glb",
+      "source_operations": 239,
+      "vertices": 16380,
+      "triangles": 8138,
+      "draw_groups": 4,
+      "bounds_min": [
+        -1.275,
+        0.0,
+        -2.63
+      ],
+      "bounds_max": [
+        1.275,
+        2.625,
+        2.405
+      ],
+      "bytes": 659260,
+      "sha256": "d3c9621623c6688018445d40b6a384300548524e589e881019187b8d1ecc3430"
+    },
+    {
+      "id": "VEH_Ambulance_City",
+      "path": "models/VEH/VEH_Ambulance_City.glb",
+      "source_operations": 236,
+      "vertices": 16332,
+      "triangles": 8142,
+      "draw_groups": 4,
+      "bounds_min": [
+        -1.275,
+        0.0,
+        -2.72
+      ],
+      "bounds_max": [
+        1.275,
+        2.485,
+        2.405
+      ],
+      "bytes": 657548,
+      "sha256": "800f6cf59c751889635ad3590cdead709c690aa616b0ea62c15b528d3e8c5c10"
+    },
+    {
+      "id": "VEH_Ambulance_Electric",
+      "path": "models/VEH/VEH_Ambulance_Electric.glb",
+      "source_operations": 218,
+      "vertices": 15660,
+      "triangles": 7758,
+      "draw_groups": 4,
+      "bounds_min": [
+        -1.275,
+        0.0,
+        -2.63
+      ],
+      "bounds_max": [
+        1.275,
+        2.485,
+        2.405
+      ],
+      "bytes": 628912,
+      "sha256": "b857196f85e6f8a1dde7339f7a64fccbb46d1a9846277c9cbe7afa0f0ab3a2df"
+    },
+    {
+      "id": "VEH_Ambulance_TraumaRig",
+      "path": "models/VEH/VEH_Ambulance_TraumaRig.glb",
+      "source_operations": 143,
+      "vertices": 12344,
+      "triangles": 6200,
+      "draw_groups": 4,
+      "bounds_min": [
+        -1.11,
+        0.0,
+        -2.1921
+      ],
+      "bounds_max": [
+        1.11,
+        1.595,
+        2.1921
+      ],
+      "bytes": 490956,
+      "sha256": "be8ee31d1425455e958c664f48c0a416441e54b3902e8d2be20d46b42fbedca3"
+    },
+    {
+      "id": "VEH_Ambulance_Bike",
+      "path": "models/VEH/VEH_Ambulance_Bike.glb",
+      "source_operations": 65,
+      "vertices": 5176,
+      "triangles": 2716,
+      "draw_groups": 4,
+      "bounds_min": [
+        -0.4046,
+        0.0,
+        -1.148
+      ],
+      "bounds_max": [
+        0.4046,
+        1.735,
+        1.03
+      ],
+      "bytes": 212948,
+      "sha256": "b9e21200ff3788f9dfd212eb99d601006522e17bf111267002cb3492ae6cc424"
+    },
+    {
+      "id": "VEH_Police_Car_01",
+      "path": "models/VEH/VEH_Police_Car_01.glb",
+      "source_operations": 128,
+      "vertices": 11396,
+      "triangles": 5726,
+      "draw_groups": 4,
+      "bounds_min": [
+        -1.09,
+        0.0,
+        -2.1921
+      ],
+      "bounds_max": [
+        1.09,
+        1.595,
+        2.1921
+      ],
+      "bytes": 463444,
+      "sha256": "900808bc2b11169d3775f586a7dfb09057730819a6960c9b675ab537a42e7254"
+    },
+    {
+      "id": "VEH_Police_Jeep_01",
+      "path": "models/VEH/VEH_Police_Jeep_01.glb",
+      "source_operations": 266,
+      "vertices": 22912,
+      "triangles": 11438,
+      "draw_groups": 4,
+      "bounds_min": [
+        -1.2625,
+        0.002,
+        -2.45
+      ],
+      "bounds_max": [
+        1.2625,
+        2.695,
+        2.385
+      ],
+      "bytes": 912472,
+      "sha256": "a274c364446adc89c5f86c92b3eee90eaf63cd27f3a13b3bcd629d58d544aeca"
+    },
+    {
+      "id": "VEH_Auto_GreenYellow",
+      "path": "models/VEH/VEH_Auto_GreenYellow.glb",
+      "source_operations": 96,
+      "vertices": 8320,
+      "triangles": 4244,
+      "draw_groups": 3,
+      "bounds_min": [
+        -0.7275,
+        0.0,
+        -1.18
+      ],
+      "bounds_max": [
+        0.7275,
+        1.905,
+        1.27
+      ],
+      "bytes": 335492,
+      "sha256": "dc06b12868f476274db06bc7c5b9c926bd11d90085f3a27645da47634c82331b"
+    },
+    {
+      "id": "VEH_Auto_BlackYellow",
+      "path": "models/VEH/VEH_Auto_BlackYellow.glb",
+      "source_operations": 96,
+      "vertices": 8320,
+      "triangles": 4244,
+      "draw_groups": 3,
+      "bounds_min": [
+        -0.7275,
+        0.0,
+        -1.18
+      ],
+      "bounds_max": [
+        0.7275,
+        1.905,
+        1.27
+      ],
+      "bytes": 335492,
+      "sha256": "d2ee5d18ee02a35030916eab41bded53e5adcac93ce6bd3632851d09ce77c009"
+    },
+    {
+      "id": "VEH_ERickshaw_01",
+      "path": "models/VEH/VEH_ERickshaw_01.glb",
+      "source_operations": 66,
+      "vertices": 6000,
+      "triangles": 3214,
+      "draw_groups": 3,
+      "bounds_min": [
+        -0.6925,
+        0.0,
+        -1.225
+      ],
+      "bounds_max": [
+        0.6925,
+        1.94,
+        1.29
+      ],
+      "bytes": 247180,
+      "sha256": "dff4d54860f3aca6258854522f95b8fe140d61e9959897f235b97522ba9d4052"
+    },
+    {
+      "id": "VEH_CycleRickshaw_01",
+      "path": "models/VEH/VEH_CycleRickshaw_01.glb",
+      "source_operations": 60,
+      "vertices": 7692,
+      "triangles": 3844,
+      "draw_groups": 2,
+      "bounds_min": [
+        -0.61,
+        0.0,
+        -1.1805
+      ],
+      "bounds_max": [
+        0.61,
+        1.9573,
+        1.33
+      ],
+      "bytes": 302152,
+      "sha256": "8c4315d527809c80c6e0464cba19112dd780eabb0d3fafcf0e1b4d29ad38a0ec"
+    },
+    {
+      "id": "VEH_Bike_Scooter_01",
+      "path": "models/VEH/VEH_Bike_Scooter_01.glb",
+      "source_operations": 53,
+      "vertices": 4648,
+      "triangles": 2434,
+      "draw_groups": 3,
+      "bounds_min": [
+        -0.4,
+        0.0,
+        -0.927
+      ],
+      "bounds_max": [
+        0.4,
+        1.345,
+        0.89
+      ],
+      "bytes": 187992,
+      "sha256": "19ba5c79542e858ffae4e350dc3357776ca6d20a5c155f727c8eacb0fdaceed8"
+    },
+    {
+      "id": "VEH_Bike_Motorcycle_01",
+      "path": "models/VEH/VEH_Bike_Motorcycle_01.glb",
+      "source_operations": 51,
+      "vertices": 4540,
+      "triangles": 2402,
+      "draw_groups": 3,
+      "bounds_min": [
+        -0.4,
+        0.0,
+        -0.99
+      ],
+      "bounds_max": [
+        0.4,
+        1.345,
+        1.03
+      ],
+      "bytes": 183920,
+      "sha256": "7e53e60c1c3c54f3fe351e7692729f63f95a0fa487e82781a612f0b3e0bcb842"
+    },
+    {
+      "id": "VEH_Car_Sedan_01",
+      "path": "models/VEH/VEH_Car_Sedan_01.glb",
+      "source_operations": 116,
+      "vertices": 10664,
+      "triangles": 5388,
+      "draw_groups": 3,
+      "bounds_min": [
+        -1.09,
+        0.0,
+        -2.1921
+      ],
+      "bounds_max": [
+        1.09,
+        1.42,
+        2.1921
+      ],
+      "bytes": 424708,
+      "sha256": "7102ff4db26355a2d3a528c18ca715e2c2da422e3e622a2e00355f10f8ebacfb"
+    },
+    {
+      "id": "VEH_Car_Hatchback_01",
+      "path": "models/VEH/VEH_Car_Hatchback_01.glb",
+      "source_operations": 116,
+      "vertices": 10664,
+      "triangles": 5388,
+      "draw_groups": 3,
+      "bounds_min": [
+        -1.09,
+        0.0,
+        -2.1921
+      ],
+      "bounds_max": [
+        1.09,
+        1.42,
+        2.1921
+      ],
+      "bytes": 424720,
+      "sha256": "dab652cddca0e34e015e40413ca43f6d4778a7f602301a7707db59228a5917e1"
+    },
+    {
+      "id": "ENV_Road_Straight_01",
+      "path": "models/ENV/ENV_Road_Straight_01.glb",
+      "source_operations": 85,
+      "vertices": 2040,
+      "triangles": 1020,
+      "draw_groups": 1,
+      "bounds_min": [
+        -6.0,
+        0.0,
+        -5.0
+      ],
+      "bounds_max": [
+        6.0,
+        0.112,
+        5.0
+      ],
+      "bytes": 80776,
+      "sha256": "eb7dd5ebaddc7e3c87c80fd29f23723b8b4f716db1e5c8e0061f15ab5bdf4160"
+    },
+    {
+      "id": "ENV_Road_Crossing_01",
+      "path": "models/ENV/ENV_Road_Crossing_01.glb",
+      "source_operations": 97,
+      "vertices": 2328,
+      "triangles": 1164,
+      "draw_groups": 1,
+      "bounds_min": [
+        -6.0,
+        0.0,
+        -5.0
+      ],
+      "bounds_max": [
+        6.0,
+        0.122,
+        5.0
+      ],
+      "bytes": 92036,
+      "sha256": "0686e43ba7fed9b78096e24493759db7f5cce518184579d47520d51346669e0e"
+    },
+    {
+      "id": "ENV_Divider_01",
+      "path": "models/ENV/ENV_Divider_01.glb",
+      "source_operations": 24,
+      "vertices": 2304,
+      "triangles": 1056,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.31,
+        0.0,
+        -1.995
+      ],
+      "bounds_max": [
+        0.31,
+        0.58,
+        1.995
+      ],
+      "bytes": 90516,
+      "sha256": "ae2a88647995a27b7498766c96b006523b3d007e93e9edcd03b7848ee3073ff3"
+    },
+    {
+      "id": "ENV_Footpath_01",
+      "path": "models/ENV/ENV_Footpath_01.glb",
+      "source_operations": 56,
+      "vertices": 1344,
+      "triangles": 672,
+      "draw_groups": 1,
+      "bounds_min": [
+        -1.495,
+        0.0,
+        -1.995
+      ],
+      "bounds_max": [
+        1.73,
+        0.18,
+        1.995
+      ],
+      "bytes": 53656,
+      "sha256": "a1bc85385ee774465cfc566b194f754f564e4436eca861d8fa68b25e2f86ad42"
+    },
+    {
+      "id": "ENV_Hospital_Gate_01",
+      "path": "models/ENV/ENV_Hospital_Gate_01.glb",
+      "source_operations": 83,
+      "vertices": 5624,
+      "triangles": 2760,
+      "draw_groups": 2,
+      "bounds_min": [
+        -4.85,
+        0.0,
+        -0.65
+      ],
+      "bounds_max": [
+        4.85,
+        5.05,
+        0.65
+      ],
+      "bytes": 224368,
+      "sha256": "61d4cb09968120de55ca8e73e188730995f565e54f9d1c352574df839aa07f99"
+    },
+    {
+      "id": "ENV_Landmark_RumiDarwaza",
+      "path": "models/ENV/ENV_Landmark_RumiDarwaza.glb",
+      "source_operations": 1034,
+      "vertices": 110400,
+      "triangles": 54420,
+      "draw_groups": 1,
+      "bounds_min": [
+        -16.4,
+        0.0,
+        -1.35
+      ],
+      "bounds_max": [
+        16.4,
+        16.7369,
+        1.724
+      ],
+      "bytes": 4628780,
+      "sha256": "619ffdaf03ad01045aff3e4f1e398b2ddfcf4173df3ec3ee7d2c9a50d9a575d7"
+    },
+    {
+      "id": "ENV_Landmark_ClockTower",
+      "path": "models/ENV/ENV_Landmark_ClockTower.glb",
+      "source_operations": 197,
+      "vertices": 19056,
+      "triangles": 9400,
+      "draw_groups": 1,
+      "bounds_min": [
+        -2.725,
+        0.0,
+        -2.725
+      ],
+      "bounds_max": [
+        2.725,
+        25.2412,
+        2.725
+      ],
+      "bytes": 743676,
+      "sha256": "7d03b6b70cb47b4aa0cdbffce1d386ba4fc6e51f3ef018850a69309daebcb2ef"
+    },
+    {
+      "id": "ENV_Landmark_DomedPalace",
+      "path": "models/ENV/ENV_Landmark_DomedPalace.glb",
+      "source_operations": 241,
+      "vertices": 23472,
+      "triangles": 11376,
+      "draw_groups": 1,
+      "bounds_min": [
+        -7.0,
+        0.0,
+        -3.0
+      ],
+      "bounds_max": [
+        7.0,
+        10.513,
+        3.0
+      ],
+      "bytes": 914488,
+      "sha256": "c74355256a5e7eafdf56cc185fd5c03072eb1b08adb98350fbea09e049f836d8"
+    },
+    {
+      "id": "ENV_Building_HazratganjArcade",
+      "path": "models/ENV/ENV_Building_HazratganjArcade.glb",
+      "source_operations": 445,
+      "vertices": 42352,
+      "triangles": 19412,
+      "draw_groups": 2,
+      "bounds_min": [
+        -7.1,
+        0.0,
+        -2.0
+      ],
+      "bounds_max": [
+        7.1,
+        7.82,
+        0.65
+      ],
+      "bytes": 1660924,
+      "sha256": "6cb9d1f52a273732be162ffcdb1e9c99688dc8c3ff86f0320d75a8c0bca4fe97"
+    },
+    {
+      "id": "ENV_Building_Old_01",
+      "path": "models/ENV/ENV_Building_Old_01.glb",
+      "source_operations": 169,
+      "vertices": 16132,
+      "triangles": 7410,
+      "draw_groups": 2,
+      "bounds_min": [
+        -3.15,
+        0.0,
+        -2.65
+      ],
+      "bounds_max": [
+        3.15,
+        9.5,
+        2.672
+      ],
+      "bytes": 633564,
+      "sha256": "e356bd7687353d856fe1a72bd63366172bc7f0ea9397672546330cd534185068"
+    },
+    {
+      "id": "ENV_Building_Old_02",
+      "path": "models/ENV/ENV_Building_Old_02.glb",
+      "source_operations": 169,
+      "vertices": 16132,
+      "triangles": 7410,
+      "draw_groups": 2,
+      "bounds_min": [
+        -3.15,
+        0.0,
+        -2.65
+      ],
+      "bounds_max": [
+        3.15,
+        9.5,
+        2.672
+      ],
+      "bytes": 634252,
+      "sha256": "b1a6d75a5be40ae2e1dfa1c72adfc36dcd1b2c79ef25136a4dc2f6f094dc76ca"
+    },
+    {
+      "id": "ENV_Building_CourtyardArch",
+      "path": "models/ENV/ENV_Building_CourtyardArch.glb",
+      "source_operations": 130,
+      "vertices": 13716,
+      "triangles": 7064,
+      "draw_groups": 1,
+      "bounds_min": [
+        -2.7,
+        0.0,
+        -0.55
+      ],
+      "bounds_max": [
+        2.7,
+        5.8101,
+        0.59
+      ],
+      "bytes": 537432,
+      "sha256": "9ce63c8609307f3239b2d21003ce6b72b7ddbe1beaf6f86ed75819561d2788f4"
+    },
+    {
+      "id": "ENV_Tree_Gulmohar",
+      "path": "models/ENV/ENV_Tree_Gulmohar.glb",
+      "source_operations": 85,
+      "vertices": 9540,
+      "triangles": 4424,
+      "draw_groups": 1,
+      "bounds_min": [
+        -3.2467,
+        0.0,
+        -2.1117
+      ],
+      "bounds_max": [
+        2.95,
+        5.6038,
+        2.05
+      ],
+      "bytes": 371284,
+      "sha256": "b82804b83127c02b1ae25aee195d0a6ea775a5f330b1aa4cb270beb7eb773176"
+    },
+    {
+      "id": "ENV_Tree_Green_01",
+      "path": "models/ENV/ENV_Tree_Green_01.glb",
+      "source_operations": 45,
+      "vertices": 5328,
+      "triangles": 2460,
+      "draw_groups": 1,
+      "bounds_min": [
+        -1.7071,
+        0.0,
+        -1.1043
+      ],
+      "bounds_max": [
+        1.7776,
+        4.512,
+        1.1733
+      ],
+      "bytes": 207924,
+      "sha256": "980720f8c4314a899a48384583ac1fe4594ce55462393be3dd0215c7be0b70f4"
+    },
+    {
+      "id": "ENV_Tree_Palm",
+      "path": "models/ENV/ENV_Tree_Palm.glb",
+      "source_operations": 110,
+      "vertices": 4176,
+      "triangles": 2208,
+      "draw_groups": 1,
+      "bounds_min": [
+        -1.9828,
+        0.02,
+        -2.1792
+      ],
+      "bounds_max": [
+        2.3815,
+        5.4419,
+        2.1792
+      ],
+      "bytes": 164956,
+      "sha256": "f84dc55f74e5c55386a66ca02bf56e2de4c71a396638d8d64bcab61281e600a3"
+    },
+    {
+      "id": "ENV_Plant_Pot_01",
+      "path": "models/ENV/ENV_Plant_Pot_01.glb",
+      "source_operations": 40,
+      "vertices": 6960,
+      "triangles": 3248,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.31,
+        0.0,
+        -0.3134
+      ],
+      "bounds_max": [
+        0.31,
+        0.9499,
+        0.31
+      ],
+      "bytes": 271320,
+      "sha256": "71094908af18c52469ffac8c6b0ae6fede8aecaea74a9f215ae919f8e94d8463"
+    },
+    {
+      "id": "ENV_Sky_Cloud_01",
+      "path": "models/ENV/ENV_Sky_Cloud_01.glb",
+      "source_operations": 5,
+      "vertices": 1800,
+      "triangles": 840,
+      "draw_groups": 1,
+      "bounds_min": [
+        -2.99,
+        -0.844,
+        -1.04
+      ],
+      "bounds_max": [
+        2.88,
+        1.256,
+        1.04
+      ],
+      "bytes": 71056,
+      "sha256": "0a37d604b7ccadbe03aa6d9c52b400211baf912334458ea1f910defad48d7340"
+    },
+    {
+      "id": "ENV_Garland_Marigold",
+      "path": "models/ENV/ENV_Garland_Marigold.glb",
+      "source_operations": 138,
+      "vertices": 49056,
+      "triangles": 22904,
+      "draw_groups": 1,
+      "bounds_min": [
+        -2.575,
+        0.0,
+        -0.07
+      ],
+      "bounds_max": [
+        2.575,
+        2.82,
+        0.07
+      ],
+      "bytes": 1904680,
+      "sha256": "511c399643a1f55788ce1bf16c6703cf0c350323be1a4c5e6d4facb8dc0e421c"
+    },
+    {
+      "id": "ENV_StreetLight_01",
+      "path": "models/ENV/ENV_StreetLight_01.glb",
+      "source_operations": 5,
+      "vertices": 348,
+      "triangles": 180,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.22,
+        0.0,
+        -0.2092
+      ],
+      "bounds_max": [
+        1.8,
+        7.45,
+        0.2092
+      ],
+      "bytes": 14896,
+      "sha256": "3d01b7d487a5d5f3d095054e4b6164659bd32b2e50903d81fa8fde1725890a46"
+    },
+    {
+      "id": "ENV_StreetLight_Heritage",
+      "path": "models/ENV/ENV_StreetLight_Heritage.glb",
+      "source_operations": 12,
+      "vertices": 1224,
+      "triangles": 604,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.36,
+        0.0,
+        -0.36
+      ],
+      "bounds_max": [
+        0.36,
+        4.68,
+        0.36
+      ],
+      "bytes": 48920,
+      "sha256": "c622d484904d73452c01d4c8b208a660607d65b23384934bc6f67b359ae765cd"
+    },
+    {
+      "id": "ENV_Electric_Pole",
+      "path": "models/ENV/ENV_Electric_Pole.glb",
+      "source_operations": 28,
+      "vertices": 1296,
+      "triangles": 704,
+      "draw_groups": 1,
+      "bounds_min": [
+        -1.0,
+        0.0,
+        -1.5005
+      ],
+      "bounds_max": [
+        1.0,
+        8.0,
+        1.5005
+      ],
+      "bytes": 52140,
+      "sha256": "220942530c025d4a771bd4c8453723112cef7e1101bb4f79750abd72ea845238"
+    },
+    {
+      "id": "ENV_Traffic_Signal_01",
+      "path": "models/ENV/ENV_Traffic_Signal_01.glb",
+      "source_operations": 15,
+      "vertices": 1152,
+      "triangles": 644,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.25,
+        0.0,
+        -0.2378
+      ],
+      "bounds_max": [
+        0.25,
+        4.875,
+        0.36
+      ],
+      "bytes": 46588,
+      "sha256": "9814b084d09e2d6bbc167b4b20d82f9cb47c4f3166b53c32bbb99de65ebf5a04"
+    },
+    {
+      "id": "ENV_RoadSign_Gantry",
+      "path": "models/ENV/ENV_RoadSign_Gantry.glb",
+      "source_operations": 28,
+      "vertices": 1352,
+      "triangles": 700,
+      "draw_groups": 2,
+      "bounds_min": [
+        -4.875,
+        0.0,
+        -0.275
+      ],
+      "bounds_max": [
+        4.875,
+        5.7,
+        0.275
+      ],
+      "bytes": 61652,
+      "sha256": "b202e0b864f0999951fa88627fe241d4505ce1dafacca077fd4e50ec95c69cb7"
+    },
+    {
+      "id": "ENV_Govt_Billboard_01",
+      "path": "models/ENV/ENV_Govt_Billboard_01.glb",
+      "source_operations": 21,
+      "vertices": 1008,
+      "triangles": 502,
+      "draw_groups": 2,
+      "bounds_min": [
+        -3.1,
+        0.0,
+        -0.933
+      ],
+      "bounds_max": [
+        3.1,
+        6.41,
+        0.66
+      ],
+      "bytes": 49376,
+      "sha256": "c63632ac0c9954618880d2bd5069e3b56b08ff22e4839910977c8b9ec27790dd"
+    },
+    {
+      "id": "ENV_Govt_Billboard_02",
+      "path": "models/ENV/ENV_Govt_Billboard_02.glb",
+      "source_operations": 21,
+      "vertices": 1008,
+      "triangles": 502,
+      "draw_groups": 2,
+      "bounds_min": [
+        -3.1,
+        0.0,
+        -0.933
+      ],
+      "bounds_max": [
+        3.1,
+        6.41,
+        0.66
+      ],
+      "bytes": 49232,
+      "sha256": "1a0f3eb245ab18394f075db5a4eb0f766aa52040df02adcd8db6df8133fdba22"
+    },
+    {
+      "id": "ENV_Govt_Billboard_03",
+      "path": "models/ENV/ENV_Govt_Billboard_03.glb",
+      "source_operations": 21,
+      "vertices": 1008,
+      "triangles": 502,
+      "draw_groups": 2,
+      "bounds_min": [
+        -3.1,
+        0.0,
+        -0.933
+      ],
+      "bounds_max": [
+        3.1,
+        6.41,
+        0.66
+      ],
+      "bytes": 50780,
+      "sha256": "6708ca26e0a3a09b21cba84175c231e1d637b9a820f92746938b11e6e5618788"
+    },
+    {
+      "id": "ENV_Statue_Elephant",
+      "path": "models/ENV/ENV_Statue_Elephant.glb",
+      "source_operations": 27,
+      "vertices": 3228,
+      "triangles": 1604,
+      "draw_groups": 1,
+      "bounds_min": [
+        -1.0,
+        0.0,
+        -1.4539
+      ],
+      "bounds_max": [
+        1.0,
+        3.12,
+        1.8721
+      ],
+      "bytes": 127104,
+      "sha256": "4e5284e605edfea4980980a3e57fa9470d3ec292dc9eaa6c69fb9cc64b62464b"
+    },
+    {
+      "id": "ENV_Riverfront_Railing",
+      "path": "models/ENV/ENV_Riverfront_Railing.glb",
+      "source_operations": 76,
+      "vertices": 3912,
+      "triangles": 2004,
+      "draw_groups": 1,
+      "bounds_min": [
+        -4.18,
+        0.0,
+        -4.2
+      ],
+      "bounds_max": [
+        4.18,
+        1.62,
+        0.275
+      ],
+      "bytes": 154112,
+      "sha256": "8c049ba1926a11030e27ec8fa1adf11e5aa48ed00768483f81172995f89344a9"
+    },
+    {
+      "id": "ENV_Showroom_Platform",
+      "path": "models/ENV/ENV_Showroom_Platform.glb",
+      "source_operations": 28,
+      "vertices": 2400,
+      "triangles": 1240,
+      "draw_groups": 1,
+      "bounds_min": [
+        -1.52,
+        0.0,
+        -1.52
+      ],
+      "bounds_max": [
+        1.52,
+        0.275,
+        1.52
+      ],
+      "bytes": 95064,
+      "sha256": "9dcda0f15d0de04423068ddc1f69ce82fe84f698ff027c99a16b2e105c3882a6"
+    },
+    {
+      "id": "ENV_Public_Board_01",
+      "path": "models/ENV/ENV_Public_Board_01.glb",
+      "source_operations": 6,
+      "vertices": 300,
+      "triangles": 138,
+      "draw_groups": 2,
+      "bounds_min": [
+        -0.85,
+        0.0,
+        -0.07
+      ],
+      "bounds_max": [
+        0.85,
+        2.75,
+        0.078
+      ],
+      "bytes": 25500,
+      "sha256": "71d9a1074377bc913df1388671b54f53c8e59124f336d64acb75797ef23d2404"
+    },
+    {
+      "id": "PRP_Stretcher_01",
+      "path": "models/PRP/PRP_Stretcher_01.glb",
+      "source_operations": 36,
+      "vertices": 2016,
+      "triangles": 1136,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.358,
+        0.0,
+        -0.975
+      ],
+      "bounds_max": [
+        0.358,
+        1.1549,
+        1.0231
+      ],
+      "bytes": 80660,
+      "sha256": "79b05e13416f39d51318c08cc4ba81f75226a5b216fd648702ad12dadf212b09"
+    },
+    {
+      "id": "PRP_Oxygen_Cylinder",
+      "path": "models/PRP/PRP_Oxygen_Cylinder.glb",
+      "source_operations": 15,
+      "vertices": 1840,
+      "triangles": 998,
+      "draw_groups": 2,
+      "bounds_min": [
+        -0.3,
+        0.0,
+        -0.23
+      ],
+      "bounds_max": [
+        0.16,
+        1.324,
+        0.18
+      ],
+      "bytes": 80168,
+      "sha256": "050dc75d23fe096c71c969b19a3c208c734845a81558a5824b87932fa47b6201"
+    },
+    {
+      "id": "PRP_Medical_Kit",
+      "path": "models/PRP/PRP_Medical_Kit.glb",
+      "source_operations": 16,
+      "vertices": 436,
+      "triangles": 214,
+      "draw_groups": 2,
+      "bounds_min": [
+        -0.2375,
+        0.005,
+        -0.1201
+      ],
+      "bounds_max": [
+        0.2375,
+        0.38,
+        0.1225
+      ],
+      "bytes": 19832,
+      "sha256": "3f94709aa4098effb58600c78fd999ddb42cc0c562f11f3934bf80576bcd9bfe"
+    },
+    {
+      "id": "PRP_Barricade_01",
+      "path": "models/PRP/PRP_Barricade_01.glb",
+      "source_operations": 36,
+      "vertices": 3124,
+      "triangles": 1478,
+      "draw_groups": 2,
+      "bounds_min": [
+        -1.08,
+        0.0,
+        -0.4
+      ],
+      "bounds_max": [
+        1.08,
+        1.19,
+        0.4
+      ],
+      "bytes": 125496,
+      "sha256": "89e814963b8e07b390ec974b53f120907bd7fb323e58950fdcd135b9f682e2b8"
+    },
+    {
+      "id": "PRP_Cone_01",
+      "path": "models/PRP/PRP_Cone_01.glb",
+      "source_operations": 11,
+      "vertices": 1824,
+      "triangles": 1032,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.21,
+        0.0,
+        -0.21
+      ],
+      "bounds_max": [
+        0.21,
+        0.72,
+        0.21
+      ],
+      "bytes": 73048,
+      "sha256": "f24f483755012a6cae9d0ee4164a7d534083112cea7fef763ae292beb2587a65"
+    },
+    {
+      "id": "PRP_Ramp_Jump",
+      "path": "models/PRP/PRP_Ramp_Jump.glb",
+      "source_operations": 37,
+      "vertices": 1170,
+      "triangles": 568,
+      "draw_groups": 1,
+      "bounds_min": [
+        -1.21,
+        0,
+        -1.6167
+      ],
+      "bounds_max": [
+        1.21,
+        1.0225,
+        1.6
+      ],
+      "bytes": 46776,
+      "sha256": "fc2d7835df4cb852526f11a253cc92a9be47402595adf4e87dbdba15d6918390"
+    },
+    {
+      "id": "PRP_Sign_Chevron",
+      "path": "models/PRP/PRP_Sign_Chevron.glb",
+      "source_operations": 9,
+      "vertices": 384,
+      "triangles": 188,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.3,
+        0.0,
+        -0.2
+      ],
+      "bounds_max": [
+        0.3,
+        2.15,
+        0.2
+      ],
+      "bytes": 16144,
+      "sha256": "244263a27146a2696d606560cb350bbd40845c1344717c6cd16d97c0a97a320c"
+    },
+    {
+      "id": "PRP_Sign_Hazratganj",
+      "path": "models/PRP/PRP_Sign_Hazratganj.glb",
+      "source_operations": 7,
+      "vertices": 392,
+      "triangles": 192,
+      "draw_groups": 2,
+      "bounds_min": [
+        -1.16,
+        0.0,
+        -0.23
+      ],
+      "bounds_max": [
+        1.16,
+        3.01,
+        0.052
+      ],
+      "bytes": 20844,
+      "sha256": "cef1c48aa200bfaf6ef7f670f76ee405ab1e0f8e2bc16089cf3dd1f35543cb4d"
+    },
+    {
+      "id": "PRP_Sign_RumiDarwaza",
+      "path": "models/PRP/PRP_Sign_RumiDarwaza.glb",
+      "source_operations": 7,
+      "vertices": 392,
+      "triangles": 192,
+      "draw_groups": 2,
+      "bounds_min": [
+        -1.16,
+        0.0,
+        -0.23
+      ],
+      "bounds_max": [
+        1.16,
+        3.01,
+        0.052
+      ],
+      "bytes": 21180,
+      "sha256": "dc36aa472610029d793226418c3f07992938314c71b4c8a489af7e8c15fe54a3"
+    },
+    {
+      "id": "PRP_Sign_KGMU",
+      "path": "models/PRP/PRP_Sign_KGMU.glb",
+      "source_operations": 7,
+      "vertices": 392,
+      "triangles": 192,
+      "draw_groups": 2,
+      "bounds_min": [
+        -1.16,
+        0.0,
+        -0.23
+      ],
+      "bounds_max": [
+        1.16,
+        3.01,
+        0.052
+      ],
+      "bytes": 20960,
+      "sha256": "4a297ba4b714053fc4f39be9b0f92015df8487c4a809b6cf1ade80c3ca1471fc"
+    },
+    {
+      "id": "PRP_Sign_Hospital",
+      "path": "models/PRP/PRP_Sign_Hospital.glb",
+      "source_operations": 7,
+      "vertices": 392,
+      "triangles": 192,
+      "draw_groups": 2,
+      "bounds_min": [
+        -1.16,
+        0.0,
+        -0.23
+      ],
+      "bounds_max": [
+        1.16,
+        3.01,
+        0.052
+      ],
+      "bytes": 21260,
+      "sha256": "b098b26d077c6efe5a2834252ebc822dca4dcfee8752089e5c92b6be930b6cf0"
+    },
+    {
+      "id": "PRP_Notice_Board",
+      "path": "models/PRP/PRP_Notice_Board.glb",
+      "source_operations": 4,
+      "vertices": 196,
+      "triangles": 102,
+      "draw_groups": 2,
+      "bounds_min": [
+        -1.0,
+        0.0,
+        -0.05
+      ],
+      "bounds_max": [
+        1.0,
+        2.3,
+        0.058
+      ],
+      "bytes": 13520,
+      "sha256": "17baa81e4671a691612c9cbd756d63c5e4505b0d44174b4b3255baeec5ec858d"
+    },
+    {
+      "id": "PRP_Cart_Fruit",
+      "path": "models/PRP/PRP_Cart_Fruit.glb",
+      "source_operations": 94,
+      "vertices": 23136,
+      "triangles": 10856,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.7,
+        0.0,
+        -0.975
+      ],
+      "bounds_max": [
+        0.7025,
+        2.125,
+        1.005
+      ],
+      "bytes": 899308,
+      "sha256": "63e062643efd09a5eec7f0967bb3dc85286e0b8480765749e27446786f8041c2"
+    },
+    {
+      "id": "PRP_Cart_Fruit_Open",
+      "path": "models/PRP/PRP_Cart_Fruit_Open.glb",
+      "source_operations": 74,
+      "vertices": 21792,
+      "triangles": 10232,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.7,
+        0.0,
+        -0.9
+      ],
+      "bounds_max": [
+        0.7,
+        1.0319,
+        0.9
+      ],
+      "bytes": 847212,
+      "sha256": "7d0de898f0aea7781bee0d477e48c782f981377c44a3223bc4fc8a967217ffbc"
+    },
+    {
+      "id": "PRP_Stall_Chai",
+      "path": "models/PRP/PRP_Stall_Chai.glb",
+      "source_operations": 32,
+      "vertices": 1996,
+      "triangles": 1014,
+      "draw_groups": 2,
+      "bounds_min": [
+        -1.055,
+        0.0,
+        -0.5685
+      ],
+      "bounds_max": [
+        1.045,
+        2.3453,
+        0.782
+      ],
+      "bytes": 82956,
+      "sha256": "4ed418473bc70199a58b382605bb67279ee49c956b58e22358fad9d292fde444"
+    },
+    {
+      "id": "PRP_Bench_01",
+      "path": "models/PRP/PRP_Bench_01.glb",
+      "source_operations": 13,
+      "vertices": 1248,
+      "triangles": 572,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.75,
+        0.0,
+        -0.3
+      ],
+      "bounds_max": [
+        0.75,
+        0.9075,
+        0.2325
+      ],
+      "bytes": 49620,
+      "sha256": "c819d66b7ef8577b0f188989c4976cf67980f7c741723a9feeebd8e2c982f008"
+    },
+    {
+      "id": "PRP_Torch",
+      "path": "models/PRP/PRP_Torch.glb",
+      "source_operations": 12,
+      "vertices": 5880,
+      "triangles": 3004,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.045,
+        0.0,
+        -0.1225
+      ],
+      "bounds_max": [
+        0.045,
+        0.09,
+        0.191
+      ],
+      "bytes": 230904,
+      "sha256": "e6c705d3327b90814e08ae9227fcd1c0f20e39f172a70c4a42b133ce4a1669e5"
+    },
+    {
+      "id": "PRP_Baton",
+      "path": "models/PRP/PRP_Baton.glb",
+      "source_operations": 12,
+      "vertices": 7272,
+      "triangles": 3684,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.031,
+        0.01,
+        -0.031
+      ],
+      "bounds_max": [
+        0.031,
+        0.738,
+        0.031
+      ],
+      "bytes": 285132,
+      "sha256": "2ab9ecf91356604486dcd542ce12049593ed46d6716fff612999808e11fb3edc"
+    },
+    {
+      "id": "PRP_Walkie_Talkie",
+      "path": "models/PRP/PRP_Walkie_Talkie.glb",
+      "source_operations": 16,
+      "vertices": 540,
+      "triangles": 280,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.0325,
+        0.0,
+        -0.019
+      ],
+      "bounds_max": [
+        0.0325,
+        0.29,
+        0.0245
+      ],
+      "bytes": 22364,
+      "sha256": "7cba3912b187e7991cdf33282aba2ba01f82df471f1540ffab81ef290977bd93"
+    },
+    {
+      "id": "PRP_Rocket_Booster",
+      "path": "models/PRP/PRP_Rocket_Booster.glb",
+      "source_operations": 6,
+      "vertices": 456,
+      "triangles": 272,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.13,
+        -0.01,
+        -0.32
+      ],
+      "bounds_max": [
+        0.13,
+        0.25,
+        0.36
+      ],
+      "bytes": 19292,
+      "sha256": "3ebd5b4e285a7972b1c2c02e9f8cd00cdaff361c6c3c1f70f8faa658666df450"
+    },
+    {
+      "id": "PRP_Siren_LightBar",
+      "path": "models/PRP/PRP_Siren_LightBar.glb",
+      "source_operations": 13,
+      "vertices": 816,
+      "triangles": 380,
+      "draw_groups": 2,
+      "bounds_min": [
+        -0.775,
+        0.0,
+        -0.14
+      ],
+      "bounds_max": [
+        0.775,
+        0.2,
+        0.14
+      ],
+      "bytes": 33696,
+      "sha256": "cc5ca699dd0ab1d21e5541d4aa7ada61680b81666b1c97535e8fd312464fae26"
+    },
+    {
+      "id": "UI3D_Popup_Kick_100",
+      "path": "models/UI3D/UI3D_Popup_Kick_100.glb",
+      "source_operations": 58,
+      "vertices": 1016,
+      "triangles": 452,
+      "draw_groups": 2,
+      "bounds_min": [
+        -1.365,
+        -0.0237,
+        -0.1
+      ],
+      "bounds_max": [
+        1.365,
+        2.0237,
+        0.11
+      ],
+      "bytes": 44548,
+      "sha256": "48c8786ab92dfaf89dc91bfcce108516f861393ec7003f8d3f88913816aa716b"
+    },
+    {
+      "id": "UI3D_Popup_BhaukaalDrift_200",
+      "path": "models/UI3D/UI3D_Popup_BhaukaalDrift_200.glb",
+      "source_operations": 58,
+      "vertices": 1016,
+      "triangles": 452,
+      "draw_groups": 2,
+      "bounds_min": [
+        -1.365,
+        -0.0237,
+        -0.1
+      ],
+      "bounds_max": [
+        1.365,
+        2.0237,
+        0.11
+      ],
+      "bytes": 44024,
+      "sha256": "4ace4460dd97e7385bb4ab45ce3680ab1c59069e66e24922aaa9a73b664e9a85"
+    },
+    {
+      "id": "UI3D_Coin",
+      "path": "models/UI3D/UI3D_Coin.glb",
+      "source_operations": 11,
+      "vertices": 1896,
+      "triangles": 972,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.4,
+        0.0,
+        -0.08
+      ],
+      "bounds_max": [
+        0.4,
+        0.8,
+        0.08
+      ],
+      "bytes": 75348,
+      "sha256": "c870279a3f1184855ba999cba7a32e7ed8ed213d8806ee754611a4e2b7d9accd"
+    },
+    {
+      "id": "FX_Impact_Burst",
+      "path": "models/FX/FX_Impact_Burst.glb",
+      "source_operations": 86,
+      "vertices": 2640,
+      "triangles": 1192,
+      "draw_groups": 1,
+      "bounds_min": [
+        -1.272,
+        -0.0316,
+        -0.0611
+      ],
+      "bounds_max": [
+        1.2695,
+        2.4962,
+        0.1612
+      ],
+      "bytes": 103660,
+      "sha256": "01f6a624b9955c1650520c363441737b6fb0576874067ac64f996fc1037b9507"
+    },
+    {
+      "id": "FX_Nitro_Ring",
+      "path": "models/FX/FX_Nitro_Ring.glb",
+      "source_operations": 18,
+      "vertices": 3072,
+      "triangles": 1472,
+      "draw_groups": 1,
+      "bounds_min": [
+        -1.695,
+        -0.095,
+        -0.12
+      ],
+      "bounds_max": [
+        1.695,
+        3.295,
+        0.12
+      ],
+      "bytes": 120796,
+      "sha256": "d3d7b9a201e0a837be52b49b00e576545d642de4c895b495888294155d049839"
+    },
+    {
+      "id": "FX_Dust_Puff",
+      "path": "models/FX/FX_Dust_Puff.glb",
+      "source_operations": 14,
+      "vertices": 5040,
+      "triangles": 2352,
+      "draw_groups": 1,
+      "bounds_min": [
+        -0.5839,
+        0.0365,
+        -0.6086
+      ],
+      "bounds_max": [
+        0.6215,
+        0.8035,
+        0.6178
+      ],
+      "bytes": 197008,
+      "sha256": "d52e1ab48c5110be344f8e1c852e8c9aa525c65f21b4bf4a62457627674a1f9f"
+    }
+  ]
+}

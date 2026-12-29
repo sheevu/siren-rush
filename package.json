@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@fontsource/barlow": "^6.0.0",
+    "@fontsource/barlow-condensed": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1",
+    "three": "^0.160.0"
+  },
+  "name": "siren-rush-lucknow",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node qa.cjs && node studio-test.cjs"
+  }
+}

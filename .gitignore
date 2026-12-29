@@ -1,0 +1,7 @@
+node_modules/
+qa.html
+*.jpg
+*.log
+.wrangler/
+dist/
+__pycache__/
